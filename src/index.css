@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  color: #172554;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background: #f5f8ff;
+}
+
+.app-background {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 12% 18%, rgba(128, 180, 244, 0.55), transparent 38%),
+    radial-gradient(ellipse at 88% 30%, rgba(200, 190, 245, 0.55), transparent 42%),
+    radial-gradient(ellipse at 55% 100%, rgba(96, 157, 237, 0.45), transparent 45%),
+    linear-gradient(120deg, #e2f8f8 0%, #ffffff 48%, #f5f0ff 100%);
+}
+
+.app-background::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 100px;
+  right: -12%;
+  width: 75%;
+  height: 380px;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    rgba(188, 216, 250, 0.16),
+    rgba(188, 172, 251, 0.13)
+  );
+  transform: rotate(-12deg);
+  pointer-events: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+input,
+select {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+button {
+  cursor: pointer;
+}
